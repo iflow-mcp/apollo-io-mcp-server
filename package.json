@@ -1,9 +1,12 @@
 {
-  "name": "apollo-io-mcp-server",
+  "name": "@iflow-mcp/apollo-io-mcp-server",
   "version": "0.1.0",
   "description": "A powerful Model Context Protocol (MCP) server implementation for seamless Apollo.io API integration, enabling AI assistants to interact with Apollo.io data",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "apollo-io-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
